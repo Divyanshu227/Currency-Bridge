@@ -16,7 +16,7 @@ const countryList = { USD:"US", EUR:"EU", GBP:"GB", INR:"IN", JPY:"JP", CNY:"CN"
   VUV:"VU", KZT:"KZ", UZS:"UZ", TJS:"TJ", TMT:"TM", KGS:"KG", BTC:"US", ETH:"US", USDT:"US", BNB:"US" };
 
 fetch("https://open.er-api.com/v6/latest/USD")
-  .then(res => res.json())
+  .then(response => response.json())
   .then(data => {
     const rates = data.rates;
 
